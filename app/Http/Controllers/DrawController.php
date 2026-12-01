@@ -24,8 +24,5 @@ class DrawController extends Controller
 
     }
 
-    public function copy(Request $request)
-    {
 
-    }
 }
